@@ -1,0 +1,1 @@
+from .rekomendasi_controller import rekomendasi_bp
